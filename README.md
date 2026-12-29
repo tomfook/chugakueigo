@@ -169,7 +169,7 @@ The app uses two main data sources:
 - **Questions** (`data/qlist.csv`): Structured question database with:
   - `question_id`: Unique identifier for each question
   - `question`: Japanese sentence
-  - `answer`: English translation
+  - `answer`: English translation (see [question wording](docs/QUESTION_WORDING.md) for preferred expressions and examples)
   - `created_at`: Question creation timestamp
   - `updated_at`: Last modification timestamp
 - **Scores** (Google Sheets): User performance data with automatic cloud sync
